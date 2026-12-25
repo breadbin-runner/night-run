@@ -11,7 +11,9 @@ NIGHT RUN is a midnight drive through a neon city built on a motherboard. Chips 
 
 ## Download
 
-**[Get the latest version](https://github.com/breadbin-runner/night-run/releases/latest)**: a free D64 disk image, ready to run.
+**[⬇ Download breadbin-night-run.zip](https://github.com/breadbin-runner/night-run/raw/main/breadbin-night-run.zip)**: the free D64 disk image and a short guide.
+
+Using a C64 Ultimate? You can also grab the [plain D64 file](https://github.com/breadbin-runner/night-run/raw/main/breadbin-night-run.d64).
 
 ![The start screen rips open and the drive begins](images/night-run.gif)
 
